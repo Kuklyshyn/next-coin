@@ -1,0 +1,2 @@
+export const markets = 'https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd';
+export const news = 'https://cloud.iexapis.com/stable/stock/{symbol}/company?token=pk_3dc73333232a49c8b8f0752e20c7ebca'

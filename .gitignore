@@ -1,0 +1,28 @@
+# dependencies
+node_modules
+
+package-lock.json
+# logs
+npm-debug.log
+
+# Nuxt build
+.nuxt
+
+# Nuxt generate
+dist
+.idea/
+build/
+deploy.js
+build.sh
+screenshots
+before-pull.sh
+
+# Backend
+backend/
+error.log
+
+#Environmental variables
+.env
+
+#Screenshots
+screenshots
